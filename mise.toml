@@ -4,7 +4,7 @@
 "github:junegunn/fzf" = "0.75.0"
 ripgrep = "16.0.0"
 "github:JohnnyMorganz/stylua" = "2.6.0"
-"github:rvben/rumdl" = "0.3.9"
+"github:rvben/rumdl" = "0.3.10"
 "github:kjanat/actionlint" = "1.17.1"
 "aqua:Kampfkarren/selene" = "0.32.0"
 
