@@ -1,7 +1,7 @@
 [tools]
 # fd is a dependency of telescope and fzf-lua
 "github:sharkdp/fd" = "10.5.2"
-"github:junegunn/fzf" = "0.76.0"
+"github:junegunn/fzf" = "0.77.0"
 ripgrep = "16.0.0"
 "github:JohnnyMorganz/stylua" = "2.7.0"
 "github:rvben/rumdl" = "0.4.4"
